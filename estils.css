@@ -712,40 +712,6 @@ header {
   background-color: #27272a;
 }
 
-.atlas-answer-card {
-  padding: 24px;
-  border-radius: 14px;
-  border: 1px solid #f1f3f5;
-  background-color: #ffffff;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
-}
-
-.atlas-answer-question {
-  margin-bottom: 12px;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
-.atlas-answer-text {
-  margin: 0 0 18px 0;
-  font-size: 0.98rem;
-  line-height: 1.6;
-  color: #1f2937;
-}
-
-.atlas-answer-text strong {
-  font-weight: 600;
-  color: var(--text-main);
-}
-
-.atlas-answer-meta {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
 .atlas-dot {
   display: inline-block;
   flex-shrink: 0;
@@ -862,6 +828,30 @@ header {
   line-height: 1.55;
   color: var(--text-muted);
 }
+
+.role-card h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px 0;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.role-card h4::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 2px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.role-card--green h4::before  { background-color: #10b981; }
+.role-card--blue h4::before   { background-color: #3b82f6; }
+.role-card--purple h4::before { background-color: #a855f7; }
+.role-card--amber h4::before  { background-color: #f59e0b; }
 
 /* Pasos del flujo de ejecución */
 .workflow-section {
